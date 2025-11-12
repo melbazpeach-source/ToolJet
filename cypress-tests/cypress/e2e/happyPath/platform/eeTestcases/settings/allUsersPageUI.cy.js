@@ -3,22 +3,22 @@ import { commonSelectors } from "Selectors/common";
 import { instanceWorkspaceSelectors } from "Selectors/superAdminSelectors";
 import {
   openAllUsersPage,
-  verifyAllUsersHeaderUI,
-  verifyTableControls,
-  verifyUsersFilterOptions,
-  verifyUserRow,
-  verifyUserActionMenu,
-  verifyResetPasswordModalUI,
-  verifyArchiveUserModalUI,
   updateUserNameAndVerifyChanges,
+  verifyAllUsersHeaderUI,
+  verifyArchiveUserModalUI,
+  verifyResetPasswordModalUI,
+  verifyTableControls,
   verifyUnarchiveUserModal,
+  verifyUserActionMenu,
+  verifyUserRow,
+  verifyUsersFilterOptions,
 } from "Support/utils/superAdminAllUsers";
 
 const userName = () => fake.firstName.toLowerCase().replace(/[^a-z]/g, "");
 const userEmail = () => fake.email.toLowerCase().replace(/[^a-z0-9@.]/g, "");
 
 describe("Instance Settings - All Users UI", () => {
- beforeEach(() => {
+  beforeEach(() => {
     cy.apiLogin();
     cy.visit("/");
   });

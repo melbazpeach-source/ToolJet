@@ -1,10 +1,10 @@
+import { commonSelectors } from "Selectors/common";
 import { commonEeSelectors, instanceSettingsSelector } from "Selectors/eeCommon";
 import { usersSelector } from "Selectors/manageUsers";
-import { commonSelectors } from "Selectors/common";
 import { instanceAllUsersSelectors, usersTableElementsInInstance } from "Selectors/superAdminSelectors";
+import { openInstanceSettings, openUserActionMenu } from "Support/utils/platform/eeCommon";
 import { instanceSettingsText } from "Texts/eeCommon";
 import { instanceAllUsersText, usersTableElementsInInstanceText } from "Texts/superAdminText";
-import { openInstanceSettings, openUserActionMenu } from "Support/utils/platform/eeCommon";
 
 export const openAllUsersPage = () => {
   openInstanceSettings();
@@ -47,7 +47,7 @@ export const openResetPasswordModal = () => {
 };
 
 export const verifyResetPasswordModalUI = (userEmail) => {
-   openResetPasswordModal();
+  openResetPasswordModal();
   cy.get('[data-cy="reset-password-title"]').should("have.text", "Reset password");
   cy.contains(userEmail).should("be.visible");
   cy.contains("label", "Automatically generate a password").should("be.visible");
