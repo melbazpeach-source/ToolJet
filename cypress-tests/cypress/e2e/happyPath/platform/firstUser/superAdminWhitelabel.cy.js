@@ -222,5 +222,3 @@ describe("Instance settings - White labelling", () => {
         });
     });
 });
-
-
