@@ -72,5 +72,4 @@ export const smtpSelectors = {
   smtpUserInput: '[data-cy="input-field-user"]',
   smtpPasswordInput: '[data-cy="input-field-password"]',
   smtpStatuslabel: '[data-cy="status-label"]',
-  };
-  
+};
